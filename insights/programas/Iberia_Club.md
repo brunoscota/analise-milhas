@@ -1,0 +1,94 @@
+# Análise Detalhada: Iberia Club
+
+
+- **Bogotá > Miami** | *Executiva*
+  - Média: **44.000** milhas/pontos
+- **Fortaleza > Madri** | *Econômica*
+  - Média: **16.000** milhas/pontos
+- **Fortaleza > Madri** | *Executiva*
+  - Média: **40.500** milhas/pontos
+- **Helsinki > Xangai** | *Executiva*
+  - Média: **62.500** milhas/pontos
+- **Lima > Madri** | *Executiva*
+  - Média: **50.500** milhas/pontos
+- **Madri > Tóquio** | *Executiva*
+  - Média: **70.500** milhas/pontos
+- **Montevidéu > Madri** | *Econômica*
+  - Média: **24.000** milhas/pontos
+- **Montevidéu > Madri** | *Executiva*
+  - Média: **60.500** milhas/pontos
+- **Nova York > Helsinki** | *Executiva*
+  - Média: **62.500** milhas/pontos
+- **Nova York > Madri** | *Executiva*
+  - Média: **40.500** milhas/pontos
+- **Perth > Hong Kong** | *Executiva*
+  - Média: **68.500** milhas/pontos
+- **Recife > Madri** | *Econômica*
+  - Média: **16.000** milhas/pontos
+- **Recife > Madri** | *Executiva*
+  - Média: **40.500** milhas/pontos
+- **Rio de Janeiro > Madri > Barcelona** | *Econômica*
+  - Média: **23.500** milhas/pontos
+- **Rio de Janeiro > Madri > Genebra** | *Econômica*
+  - Média: **23.500** milhas/pontos
+- **Rio de Janeiro > Madri > Ibiza** | *Econômica*
+  - Média: **23.166** milhas/pontos
+  - Variação: 22.500 a 23.500 milhas/pontos
+- **Rio de Janeiro > Madri > Oslo** | *Econômica*
+  - Média: **29.500** milhas/pontos
+- **Rio de Janeiro > Madri > Porto** | *Econômica*
+  - Média: **24.125** milhas/pontos
+  - Variação: 23.500 a 24.750 milhas/pontos
+- **Rio de Janeiro > Madri > Roma** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **Rio de Janeiro > Madri > Veneza** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **Rio de Janeiro > Madri** | *Econômica*
+  - Média: **20.000** milhas/pontos
+- **Rio de Janeiro > Madri** | *Executiva*
+  - Média: **50.500** milhas/pontos
+- **Seul > Helsinki** | *Executiva*
+  - Média: **62.500** milhas/pontos
+- **São Paulo > Doha > Cairo** | *Econômica*
+  - Média: **40.000** milhas/pontos
+- **São Paulo > Doha > Maldivas** | *Econômica*
+  - Média: **42.500** milhas/pontos
+- **São Paulo > Doha > Tóquio** | *Econômica*
+  - Média: **50.000** milhas/pontos
+- **São Paulo > Doha** | *Executiva*
+  - Média: **70.000** milhas/pontos
+- **São Paulo > Madri > Atenas** | *Econômica*
+  - Média: **29.500** milhas/pontos
+- **São Paulo > Madri > Barcelona** | *Econômica*
+  - Média: **23.500** milhas/pontos
+- **São Paulo > Madri > Berlim** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Bruxelas** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Dublin** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Genebra** | *Econômica*
+  - Média: **23.500** milhas/pontos
+- **São Paulo > Madri > Ibiza** | *Econômica*
+  - Média: **23.500** milhas/pontos
+- **São Paulo > Madri > Milão** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Nice** | *Econômica*
+  - Média: **23.500** milhas/pontos
+- **São Paulo > Madri > Nápoles** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Praga** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Roma** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Veneza** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Viena** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri > Zurique** | *Econômica*
+  - Média: **26.500** milhas/pontos
+- **São Paulo > Madri** | *Econômica*
+  - Média: **20.000** milhas/pontos
+- **São Paulo > Madri** | *Executiva*
+  - Média: **50.500** milhas/pontos
+

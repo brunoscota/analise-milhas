@@ -1,0 +1,45 @@
+# Análise Detalhada: Flying Blue
+
+
+- **Fortaleza > Paris** | *Econômica*
+  - Média: **36.250** milhas/pontos
+  - Variação: 36.000 a 36.500 milhas/pontos
+- **Nova York > Cancún** | *Executiva*
+  - Média: **41.000** milhas/pontos
+- **Nova York > Keflavik** | *Executiva*
+  - Média: **52.000** milhas/pontos
+- **Paris > Perth** | *Executiva*
+  - Média: **159.500** milhas/pontos
+- **Perth > Paris** | *Executiva*
+  - Média: **159.500** milhas/pontos
+- **Rio de Janeiro > Amsterdam** | *Executiva*
+  - Média: **116.000** milhas/pontos
+- **Rio de Janeiro > Atlanta** | *Econômica*
+  - Média: **30.500** milhas/pontos
+- **Rio de Janeiro > Paris** | *Econômica*
+  - Média: **65.833** milhas/pontos
+  - Variação: 65.000 a 66.000 milhas/pontos
+- **Rio de Janeiro > Paris** | *Executiva*
+  - Média: **85.000** milhas/pontos
+- **Salvador > Paris** | *Econômica*
+  - Média: **48.250** milhas/pontos
+  - Variação: 31.000 a 51.000 milhas/pontos
+- **Salvador > Paris** | *Executiva*
+  - Média: **85.000** milhas/pontos
+- **São Paulo > Amsterdam** | *Econômica*
+  - Média: **30.000** milhas/pontos
+- **São Paulo > Atlanta** | *Econômica*
+  - Média: **29.500** milhas/pontos
+- **São Paulo > Nova York** | *Econômica*
+  - Média: **30.000** milhas/pontos
+- **São Paulo > Paris > Dubai** | *Econômica*
+  - Média: **65.500** milhas/pontos
+  - Variação: 51.000 a 80.000 milhas/pontos
+- **São Paulo > Paris > Roma** | *Executiva*
+  - Média: **85.000** milhas/pontos
+- **São Paulo > Paris** | *Econômica*
+  - Média: **41.726** milhas/pontos
+  - Variação: 35.500 a 54.000 milhas/pontos
+- **São Paulo > Paris** | *Executiva*
+  - Média: **85.000** milhas/pontos
+

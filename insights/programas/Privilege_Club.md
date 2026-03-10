@@ -1,0 +1,65 @@
+# Análise Detalhada: Privilege Club
+
+
+- **Amsterdam > Hong Kong** | *Executiva*
+  - Média: **92.750** milhas/pontos
+- **Doha > Auckland** | *Executiva*
+  - Média: **70.000** milhas/pontos
+- **Doha > Cairo** | *Primeira Classe*
+  - Média: **39.000** milhas/pontos
+- **Doha > Tóquio** | *Executiva*
+  - Média: **60.000** milhas/pontos
+- **Los Angeles > Nadi** | *Executiva*
+  - Média: **92.750** milhas/pontos
+- **Melbourne > Hong Kong** | *Executiva*
+  - Média: **77.300** milhas/pontos
+- **Rio de Janeiro > Dallas** | *Econômica*
+  - Média: **25.416** milhas/pontos
+  - Variação: 24.750 a 25.750 milhas/pontos
+- **Santiago > Nova York** | *Executiva*
+  - Média: **77.250** milhas/pontos
+- **Sydney > Hong Kong** | *Executiva*
+  - Média: **77.300** milhas/pontos
+- **São Paulo > Boston** | *Econômica*
+  - Média: **25.750** milhas/pontos
+- **São Paulo > Boston** | *Executiva*
+  - Média: **77.250** milhas/pontos
+- **São Paulo > Casablanca** | *Econômica*
+  - Média: **25.750** milhas/pontos
+- **São Paulo > Casablanca** | *Executiva*
+  - Média: **77.300** milhas/pontos
+- **São Paulo > Cidade do México** | *Econômica*
+  - Média: **25.750** milhas/pontos
+- **São Paulo > Doha > Cairo** | *Econômica*
+  - Média: **40.000** milhas/pontos
+- **São Paulo > Doha > Cairo** | *Executiva + Primeira Classe*
+  - Média: **80.000** milhas/pontos
+- **São Paulo > Doha > Hong Kong** | *Executiva + Primeira Classe*
+  - Média: **104.500** milhas/pontos
+  - Variação: 95.000 a 114.000 milhas/pontos
+- **São Paulo > Doha > Maldivas** | *Executiva + Primeira Classe*
+  - Média: **93.500** milhas/pontos
+  - Variação: 85.000 a 102.000 milhas/pontos
+- **São Paulo > Doha > Paris** | *Executiva*
+  - Média: **90.000** milhas/pontos
+- **São Paulo > Doha > Tóquio** | *Econômica*
+  - Média: **50.000** milhas/pontos
+- **São Paulo > Doha > Zanzibar** | *Econômica*
+  - Média: **42.500** milhas/pontos
+- **São Paulo > Doha** | *Executiva*
+  - Média: **70.000** milhas/pontos
+- **São Paulo > Lima** | *Econômica*
+  - Média: **13.000** milhas/pontos
+- **São Paulo > Lima** | *Executiva*
+  - Média: **38.750** milhas/pontos
+- **São Paulo > Los Angeles** | *Executiva*
+  - Média: **92.750** milhas/pontos
+- **São Paulo > Miami** | *Executiva*
+  - Média: **77.250** milhas/pontos
+- **São Paulo > Nova York** | *Executiva*
+  - Média: **77.250** milhas/pontos
+- **São Paulo > Orlando** | *Executiva*
+  - Média: **77.250** milhas/pontos
+- **São Paulo > Santiago** | *Executiva*
+  - Média: **22.000** milhas/pontos
+

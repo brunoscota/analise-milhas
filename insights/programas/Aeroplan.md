@@ -1,0 +1,63 @@
+# Análise Detalhada: Aeroplan
+
+
+- **Belo Horizonte > Orlando** | *Econômica*
+  - Média: **23.200** milhas/pontos
+- **Belo Horizonte > Orlando** | *Executiva*
+  - Média: **40.438** milhas/pontos
+  - Variação: 40.300 a 40.600 milhas/pontos
+- **Buenos Aires > Frankfurt** | *Primeira Classe*
+  - Média: **130.000** milhas/pontos
+- **Buenos Aires > Quito > San José** | *Executiva*
+  - Média: **50.000** milhas/pontos
+- **Campinas > Fort Lauderdale** | *Executiva*
+  - Média: **50.000** milhas/pontos
+- **Campinas > Lisboa** | *Econômica*
+  - Média: **27.500** milhas/pontos
+- **Campinas > Lisboa** | *Executiva*
+  - Média: **47.864** milhas/pontos
+  - Variação: 47.300 a 48.100 milhas/pontos
+- **Campinas > Orlando** | *Executiva*
+  - Média: **50.000** milhas/pontos
+- **Frankfurt > São Paulo** | *Primeira Classe*
+  - Média: **100.000** milhas/pontos
+- **Londres > Mumbai** | *Primeira Classe*
+  - Média: **105.000** milhas/pontos
+  - Variação: 90.000 a 120.000 milhas/pontos
+- **Melbourne > Singapura** | *Executiva*
+  - Média: **45.000** milhas/pontos
+- **Nova Deli > Melbourne** | *Primeira Classe*
+  - Média: **100.000** milhas/pontos
+- **Nova Deli > São Francisco** | *Primeira Classe*
+  - Média: **130.000** milhas/pontos
+- **Nova York > Mumbai** | *Primeira Classe*
+  - Média: **130.000** milhas/pontos
+- **Nova York > Roma** | *Econômica*
+  - Média: **40.000** milhas/pontos
+- **Paris > Pequim** | *Primeira Classe*
+  - Média: **100.000** milhas/pontos
+- **Santiago > Bogotá > Montreal** | *Executiva*
+  - Média: **60.000** milhas/pontos
+- **São Paulo > Frankfurt** | *Primeira Classe*
+  - Média: **100.000** milhas/pontos
+- **São Paulo > Joanesburgo > Perth** | *Executiva*
+  - Média: **90.000** milhas/pontos
+- **São Paulo > Joanesburgo** | *Executiva*
+  - Média: **41.800** milhas/pontos
+- **São Paulo > Madri > Pequim** | *Econômica*
+  - Média: **60.000** milhas/pontos
+- **São Paulo > Madri > Pequim** | *Executiva*
+  - Média: **90.000** milhas/pontos
+- **São Paulo > Montreal** | *Executiva*
+  - Média: **59.000** milhas/pontos
+- **São Paulo > Roma** | *Econômica*
+  - Média: **45.000** milhas/pontos
+- **São Paulo > Roma** | *Executiva*
+  - Média: **80.000** milhas/pontos
+- **São Paulo > Zurique** | *Executiva*
+  - Média: **80.000** milhas/pontos
+- **Tóquio > Honolulu** | *Primeira Classe*
+  - Média: **90.000** milhas/pontos
+- **Tóquio > São Francisco** | *Primeira Classe*
+  - Média: **110.000** milhas/pontos
+

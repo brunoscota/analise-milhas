@@ -1,0 +1,386 @@
+# Análise Detalhada: Smiles
+
+
+- **Belo Horizonte > Panamá > Curaçao** | *Executiva*
+  - Média: **158.400** milhas/pontos
+- **Belo Horizonte > Panamá > San Andrés** | *Executiva*
+  - Média: **141.000** milhas/pontos
+- **Belo Horizonte > Panamá** | *Econômica*
+  - Média: **56.900** milhas/pontos
+  - Variação: 56.200 a 57.600 milhas/pontos
+- **Belo Horizonte > Panamá** | *Executiva*
+  - Média: **123.875** milhas/pontos
+  - Variação: 121.100 a 127.300 milhas/pontos
+- **Belém > Miami** | *Econômica*
+  - Média: **44.833** milhas/pontos
+  - Variação: 41.000 a 47.000 milhas/pontos
+- **Bogotá > Miami** | *Executiva*
+  - Média: **79.700** milhas/pontos
+- **Brasília > Bogotá** | *Econômica*
+  - Média: **37.833** milhas/pontos
+  - Variação: 33.500 a 42.500 milhas/pontos
+- **Brasília > Buenos Aires** | *Econômica*
+  - Média: **36.500** milhas/pontos
+  - Variação: 33.000 a 40.000 milhas/pontos
+- **Brasília > Cancún** | *Econômica*
+  - Média: **63.250** milhas/pontos
+  - Variação: 61.000 a 67.000 milhas/pontos
+- **Brasília > Miami** | *Econômica*
+  - Média: **51.888** milhas/pontos
+  - Variação: 47.500 a 61.000 milhas/pontos
+- **Brasília > Orlando** | *Econômica*
+  - Média: **74.611** milhas/pontos
+  - Variação: 59.500 a 78.000 milhas/pontos
+- **Brasília > Panamá > Cartagena** | *Executiva*
+  - Média: **128.900** milhas/pontos
+- **Brasília > Panamá > Miami** | *Executiva*
+  - Média: **155.400** milhas/pontos
+- **Brasília > Panamá > San Andrés** | *Executiva*
+  - Média: **126.800** milhas/pontos
+- **Brasília > Panamá** | *Econômica*
+  - Média: **64.350** milhas/pontos
+  - Variação: 50.900 a 77.800 milhas/pontos
+- **Brasília > Panamá** | *Executiva*
+  - Média: **107.000** milhas/pontos
+- **Buenos Aires > Miami** | *Executiva*
+  - Média: **203.000** milhas/pontos
+- **Buenos Aires > Nova York** | *Executiva*
+  - Média: **242.322** milhas/pontos
+  - Variação: 241.000 a 248.100 milhas/pontos
+- **Buenos Aires > Nova York** | *Primeira Classe*
+  - Média: **330.475** milhas/pontos
+  - Variação: 326.400 a 334.300 milhas/pontos
+- **Cidade do México > Madri** | *Econômica*
+  - Média: **56.000** milhas/pontos
+- **Dubai > Seul** | *Executiva*
+  - Média: **131.200** milhas/pontos
+- **Fortaleza > Orlando** | *Econômica*
+  - Média: **77.750** milhas/pontos
+  - Variação: 75.000 a 80.500 milhas/pontos
+- **Fortaleza > Paris** | *Econômica*
+  - Média: **80.100** milhas/pontos
+  - Variação: 79.000 a 80.700 milhas/pontos
+- **Fortaleza > Paris** | *Executiva*
+  - Média: **421.498** milhas/pontos
+  - Variação: 419.400 a 427.600 milhas/pontos
+- **Goiânia > Brasília > Miami** | *Econômica*
+  - Média: **65.750** milhas/pontos
+  - Variação: 64.500 a 67.000 milhas/pontos
+- **Joanesburgo > Perth** | *Executiva*
+  - Média: **229.200** milhas/pontos
+- **Lima > Miami** | *Executiva*
+  - Média: **121.400** milhas/pontos
+- **Lisboa > Miami** | *Executiva*
+  - Média: **230.166** milhas/pontos
+  - Variação: 228.700 a 233.100 milhas/pontos
+- **Manaus > Panamá** | *Econômica*
+  - Média: **25.600** milhas/pontos
+- **Melbourne > Singapura** | *Executiva*
+  - Média: **232.150** milhas/pontos
+  - Variação: 228.700 a 235.600 milhas/pontos
+- **Milão > Nova York** | *Executiva*
+  - Média: **351.300** milhas/pontos
+  - Variação: 350.100 a 352.500 milhas/pontos
+- **Recife > Brasília > Buenos Aires** | *Econômica*
+  - Média: **45.250** milhas/pontos
+  - Variação: 44.000 a 46.500 milhas/pontos
+- **Rio de Janeiro > Amsterdam** | *Executiva*
+  - Média: **554.596** milhas/pontos
+  - Variação: 549.800 a 560.500 milhas/pontos
+- **Rio de Janeiro > Belo Horizonte > Panamá > Nassau** | *Executiva*
+  - Média: **177.000** milhas/pontos
+- **Rio de Janeiro > Brasília > Orlando** | *Econômica*
+  - Média: **52.500** milhas/pontos
+- **Rio de Janeiro > Buenos Aires > Bariloche** | *Econômica*
+  - Média: **52.850** milhas/pontos
+  - Variação: 46.900 a 61.300 milhas/pontos
+- **Rio de Janeiro > Buenos Aires > El Calafate** | *Econômica*
+  - Média: **55.100** milhas/pontos
+  - Variação: 47.900 a 62.300 milhas/pontos
+- **Rio de Janeiro > Buenos Aires** | *Econômica*
+  - Média: **19.833** milhas/pontos
+  - Variação: 15.000 a 30.000 milhas/pontos
+- **Rio de Janeiro > Buenos Aires** | *Executiva*
+  - Média: **104.700** milhas/pontos
+  - Variação: 101.700 a 106.700 milhas/pontos
+- **Rio de Janeiro > Dallas** | *Econômica*
+  - Média: **78.566** milhas/pontos
+  - Variação: 76.000 a 82.200 milhas/pontos
+- **Rio de Janeiro > Dallas** | *Executiva*
+  - Média: **253.550** milhas/pontos
+  - Variação: 248.900 a 258.200 milhas/pontos
+- **Rio de Janeiro > Dubai** | *Executiva*
+  - Média: **627.677** milhas/pontos
+  - Variação: 616.700 a 635.300 milhas/pontos
+- **Rio de Janeiro > Fortaleza > Orlando** | *Econômica*
+  - Média: **57.500** milhas/pontos
+  - Variação: 55.000 a 60.000 milhas/pontos
+- **Rio de Janeiro > Lisboa > Londres** | *Econômica*
+  - Média: **86.433** milhas/pontos
+  - Variação: 82.000 a 94.600 milhas/pontos
+- **Rio de Janeiro > Lisboa > Madri** | *Econômica*
+  - Média: **102.800** milhas/pontos
+- **Rio de Janeiro > Mendoza** | *Econômica*
+  - Média: **50.000** milhas/pontos
+  - Variação: 48.000 a 52.000 milhas/pontos
+- **Rio de Janeiro > Miami > Los Angeles** | *Econômica*
+  - Média: **96.450** milhas/pontos
+  - Variação: 93.400 a 99.500 milhas/pontos
+- **Rio de Janeiro > Miami > Nova York** | *Executiva*
+  - Média: **263.100** milhas/pontos
+  - Variação: 258.700 a 273.500 milhas/pontos
+- **Rio de Janeiro > Miami** | *Econômica*
+  - Média: **60.641** milhas/pontos
+  - Variação: 57.700 a 65.000 milhas/pontos
+- **Rio de Janeiro > Montevidéu** | *Econômica*
+  - Média: **21.066** milhas/pontos
+  - Variação: 12.500 a 39.500 milhas/pontos
+- **Rio de Janeiro > Nova York > Boston** | *Executiva*
+  - Média: **245.900** milhas/pontos
+  - Variação: 241.400 a 250.400 milhas/pontos
+- **Rio de Janeiro > Nova York > Toronto** | *Executiva*
+  - Média: **259.950** milhas/pontos
+  - Variação: 257.000 a 262.900 milhas/pontos
+- **Rio de Janeiro > Nova York** | *Econômica Premium*
+  - Média: **110.800** milhas/pontos
+  - Variação: 110.200 a 112.300 milhas/pontos
+- **Rio de Janeiro > Nova York** | *Econômica*
+  - Média: **70.100** milhas/pontos
+  - Variação: 66.400 a 73.600 milhas/pontos
+- **Rio de Janeiro > Paris** | *Econômica*
+  - Média: **103.174** milhas/pontos
+  - Variação: 99.700 a 106.700 milhas/pontos
+- **Rio de Janeiro > Paris** | *Executiva*
+  - Média: **551.116** milhas/pontos
+  - Variação: 544.000 a 554.600 milhas/pontos
+- **Rio de Janeiro > Toronto** | *Econômica*
+  - Média: **75.808** milhas/pontos
+  - Variação: 58.800 a 79.000 milhas/pontos
+- **Salvador > Buenos Aires > Santiago** | *Econômica*
+  - Média: **47.700** milhas/pontos
+  - Variação: 47.500 a 47.900 milhas/pontos
+- **Salvador > Lisboa > Madri** | *Econômica*
+  - Média: **87.701** milhas/pontos
+  - Variação: 84.900 a 92.200 milhas/pontos
+- **Salvador > Lisboa > Roma** | *Econômica*
+  - Média: **96.900** milhas/pontos
+  - Variação: 94.400 a 101.900 milhas/pontos
+- **Salvador > Madri > Lisboa** | *Econômica*
+  - Média: **86.700** milhas/pontos
+  - Variação: 85.700 a 88.200 milhas/pontos
+- **Salvador > Madri** | *Econômica*
+  - Média: **74.360** milhas/pontos
+  - Variação: 73.100 a 75.200 milhas/pontos
+- **Salvador > Paris** | *Econômica*
+  - Média: **89.837** milhas/pontos
+  - Variação: 86.500 a 96.000 milhas/pontos
+- **Salvador > Paris** | *Executiva*
+  - Média: **476.613** milhas/pontos
+  - Variação: 472.000 a 481.200 milhas/pontos
+- **Santiago > Miami** | *Executiva*
+  - Média: **202.550** milhas/pontos
+  - Variação: 189.900 a 215.200 milhas/pontos
+- **Santiago > Toronto** | *Executiva*
+  - Média: **213.800** milhas/pontos
+- **Seul > Atlanta** | *Executiva*
+  - Média: **231.633** milhas/pontos
+  - Variação: 228.700 a 233.100 milhas/pontos
+- **Seul > Singapura** | *Executiva*
+  - Média: **90.200** milhas/pontos
+- **São Paulo > Amsterdam > Pequim** | *Econômica*
+  - Média: **197.200** milhas/pontos
+- **São Paulo > Amsterdam** | *Econômica*
+  - Média: **109.841** milhas/pontos
+  - Variação: 106.100 a 118.100 milhas/pontos
+- **São Paulo > Amsterdam** | *Executiva*
+  - Média: **566.958** milhas/pontos
+  - Variação: 562.100 a 573.000 milhas/pontos
+- **São Paulo > Assunção** | *Econômica*
+  - Média: **35.500** milhas/pontos
+  - Variação: 34.500 a 36.000 milhas/pontos
+- **São Paulo > Buenos Aires > Ushuaia** | *Econômica*
+  - Média: **55.150** milhas/pontos
+  - Variação: 49.800 a 67.400 milhas/pontos
+- **São Paulo > Buenos Aires** | *Econômica*
+  - Média: **33.152** milhas/pontos
+  - Variação: 27.000 a 36.500 milhas/pontos
+- **São Paulo > Buenos Aires** | *Executiva*
+  - Média: **63.178** milhas/pontos
+  - Variação: 62.800 a 64.000 milhas/pontos
+- **São Paulo > Casablanca > Lisboa** | *Econômica*
+  - Média: **76.600** milhas/pontos
+- **São Paulo > Cidade do Cabo** | *Econômica*
+  - Média: **68.933** milhas/pontos
+  - Variação: 68.200 a 70.200 milhas/pontos
+- **São Paulo > Cidade do Cabo** | *Executiva*
+  - Média: **174.712** milhas/pontos
+  - Variação: 171.600 a 182.300 milhas/pontos
+- **São Paulo > Cidade do México > Amsterdam** | *Econômica*
+  - Média: **96.500** milhas/pontos
+- **São Paulo > Cidade do México > Dallas** | *Econômica*
+  - Média: **54.100** milhas/pontos
+- **São Paulo > Cidade do México > Madri** | *Econômica*
+  - Média: **96.766** milhas/pontos
+  - Variação: 95.700 a 105.300 milhas/pontos
+- **São Paulo > Cidade do México > Monterrey > Tóquio** | *Econômica*
+  - Média: **119.500** milhas/pontos
+- **São Paulo > Cidade do México > Monterrey > Tóquio** | *Executiva*
+  - Média: **297.400** milhas/pontos
+- **São Paulo > Cidade do México > Montreal** | *Econômica*
+  - Média: **67.466** milhas/pontos
+  - Variação: 64.700 a 71.100 milhas/pontos
+- **São Paulo > Cidade do México > Nova York** | *Econômica*
+  - Média: **62.700** milhas/pontos
+- **São Paulo > Cidade do México > Paris** | *Executiva*
+  - Média: **256.300** milhas/pontos
+- **São Paulo > Cidade do México > São Francisco** | *Econômica*
+  - Média: **60.700** milhas/pontos
+- **São Paulo > Cidade do México > Toronto** | *Econômica*
+  - Média: **62.000** milhas/pontos
+- **São Paulo > Cidade do México** | *Econômica*
+  - Média: **43.100** milhas/pontos
+- **São Paulo > Dallas > Aspen** | *Econômica*
+  - Média: **89.600** milhas/pontos
+- **São Paulo > Dallas > Honolulu** | *Econômica*
+  - Média: **129.200** milhas/pontos
+- **São Paulo > Dallas > Los Angeles** | *Econômica*
+  - Média: **82.150** milhas/pontos
+  - Variação: 80.300 a 84.000 milhas/pontos
+- **São Paulo > Dallas** | *Econômica*
+  - Média: **74.750** milhas/pontos
+  - Variação: 70.900 a 79.800 milhas/pontos
+- **São Paulo > Dubai** | *Executiva*
+  - Média: **658.000** milhas/pontos
+  - Variação: 653.200 a 665.300 milhas/pontos
+- **São Paulo > Istambul** | *Econômica*
+  - Média: **160.300** milhas/pontos
+- **São Paulo > Joanesburgo > Dar es Salaam** | *Econômica*
+  - Média: **109.524** milhas/pontos
+  - Variação: 108.200 a 111.400 milhas/pontos
+- **São Paulo > Joanesburgo > Dar es Salaam** | *Executiva*
+  - Média: **272.400** milhas/pontos
+- **São Paulo > Joanesburgo > Ilhas Maurício** | *Econômica*
+  - Média: **116.250** milhas/pontos
+  - Variação: 115.100 a 117.400 milhas/pontos
+- **São Paulo > Joanesburgo > Perth** | *Econômica*
+  - Média: **170.800** milhas/pontos
+- **São Paulo > Joanesburgo > Perth** | *Executiva*
+  - Média: **425.400** milhas/pontos
+- **São Paulo > Joanesburgo** | *Econômica*
+  - Média: **79.900** milhas/pontos
+- **São Paulo > Joanesburgo** | *Executiva*
+  - Média: **202.766** milhas/pontos
+  - Variação: 201.000 a 206.800 milhas/pontos
+- **São Paulo > Lisboa > Londres** | *Econômica*
+  - Média: **93.800** milhas/pontos
+- **São Paulo > Lisboa > Madri** | *Econômica*
+  - Média: **100.066** milhas/pontos
+  - Variação: 98.900 a 100.900 milhas/pontos
+- **São Paulo > Lisboa > Milão** | *Econômica*
+  - Média: **111.700** milhas/pontos
+- **São Paulo > Lisboa > Roma** | *Econômica*
+  - Média: **118.300** milhas/pontos
+- **São Paulo > Luanda > Lisboa** | *Econômica*
+  - Média: **96.400** milhas/pontos
+- **São Paulo > Luanda > Lisboa** | *Executiva*
+  - Média: **458.700** milhas/pontos
+- **São Paulo > Madri > Istambul** | *Econômica*
+  - Média: **152.250** milhas/pontos
+  - Variação: 60.600 a 243.900 milhas/pontos
+- **São Paulo > Madri > Lisboa** | *Econômica*
+  - Média: **101.344** milhas/pontos
+  - Variação: 100.900 a 102.900 milhas/pontos
+- **São Paulo > Madri > Porto** | *Econômica*
+  - Média: **99.100** milhas/pontos
+- **São Paulo > Mendoza** | *Econômica*
+  - Média: **45.375** milhas/pontos
+  - Variação: 44.500 a 47.500 milhas/pontos
+- **São Paulo > Miami > Filadélfia** | *Econômica*
+  - Média: **83.650** milhas/pontos
+  - Variação: 82.600 a 84.700 milhas/pontos
+- **São Paulo > Miami > Las Vegas** | *Econômica*
+  - Média: **91.400** milhas/pontos
+  - Variação: 88.800 a 94.000 milhas/pontos
+- **São Paulo > Miami > Orlando** | *Econômica*
+  - Média: **69.350** milhas/pontos
+  - Variação: 67.700 a 71.000 milhas/pontos
+- **São Paulo > Miami** | *Econômica Premium*
+  - Média: **97.185** milhas/pontos
+  - Variação: 93.700 a 105.900 milhas/pontos
+- **São Paulo > Miami** | *Econômica*
+  - Média: **64.622** milhas/pontos
+  - Variação: 56.500 a 93.700 milhas/pontos
+- **São Paulo > Miami** | *Executiva*
+  - Média: **200.073** milhas/pontos
+  - Variação: 194.300 a 201.500 milhas/pontos
+- **São Paulo > Miami** | *Primeira Classe*
+  - Média: **257.588** milhas/pontos
+  - Variação: 249.900 a 264.300 milhas/pontos
+- **São Paulo > Montevidéu** | *Econômica*
+  - Média: **33.958** milhas/pontos
+  - Variação: 25.000 a 36.000 milhas/pontos
+- **São Paulo > Montreal** | *Econômica*
+  - Média: **73.645** milhas/pontos
+  - Variação: 66.600 a 77.800 milhas/pontos
+- **São Paulo > Nova York** | *Econômica*
+  - Média: **70.553** milhas/pontos
+  - Variação: 65.900 a 74.200 milhas/pontos
+- **São Paulo > Nova York** | *Executiva*
+  - Média: **232.558** milhas/pontos
+  - Variação: 226.500 a 235.000 milhas/pontos
+- **São Paulo > Oranjestad** | *Econômica*
+  - Média: **53.500** milhas/pontos
+  - Variação: 41.500 a 59.500 milhas/pontos
+- **São Paulo > Panamá > Cancún** | *Econômica*
+  - Média: **63.800** milhas/pontos
+  - Variação: 63.400 a 64.200 milhas/pontos
+- **São Paulo > Panamá > Chicago** | *Econômica*
+  - Média: **94.275** milhas/pontos
+  - Variação: 88.800 a 97.500 milhas/pontos
+- **São Paulo > Panamá > San Andrés** | *Econômica*
+  - Média: **70.000** milhas/pontos
+  - Variação: 66.700 a 73.300 milhas/pontos
+- **São Paulo > Panamá > St. Martin** | *Econômica*
+  - Média: **88.650** milhas/pontos
+  - Variação: 87.600 a 89.700 milhas/pontos
+- **São Paulo > Panamá > Washington** | *Econômica*
+  - Média: **67.850** milhas/pontos
+  - Variação: 56.900 a 78.800 milhas/pontos
+- **São Paulo > Panamá** | *Econômica*
+  - Média: **54.975** milhas/pontos
+  - Variação: 52.300 a 56.600 milhas/pontos
+- **São Paulo > Paris > Dubai** | *Econômica*
+  - Média: **171.550** milhas/pontos
+  - Variação: 165.900 a 177.200 milhas/pontos
+- **São Paulo > Paris > Roma** | *Executiva*
+  - Média: **677.300** milhas/pontos
+- **São Paulo > Paris** | *Econômica*
+  - Média: **105.506** milhas/pontos
+  - Variação: 102.100 a 110.300 milhas/pontos
+- **São Paulo > Paris** | *Executiva*
+  - Média: **559.428** milhas/pontos
+  - Variação: 557.100 a 568.000 milhas/pontos
+- **São Paulo > Porto > Lisboa > Londres** | *Econômica*
+  - Média: **98.700** milhas/pontos
+  - Variação: 93.400 a 104.000 milhas/pontos
+- **São Paulo > Punta Cana** | *Econômica*
+  - Média: **49.041** milhas/pontos
+  - Variação: 37.000 a 68.000 milhas/pontos
+- **São Paulo > Santa Cruz de la Sierra** | *Econômica*
+  - Média: **18.750** milhas/pontos
+  - Variação: 18.000 a 19.500 milhas/pontos
+- **São Paulo > Santiago** | *Econômica*
+  - Média: **43.050** milhas/pontos
+  - Variação: 42.700 a 44.000 milhas/pontos
+- **São Paulo > Santiago** | *Executiva*
+  - Média: **94.975** milhas/pontos
+  - Variação: 92.500 a 95.200 milhas/pontos
+- **São Paulo > Toronto > Nova York** | *Econômica*
+  - Média: **93.800** milhas/pontos
+  - Variação: 93.200 a 95.000 milhas/pontos
+- **São Paulo > Toronto > Washington** | *Econômica*
+  - Média: **86.100** milhas/pontos
+- **São Paulo > Toronto** | *Econômica*
+  - Média: **81.983** milhas/pontos
+  - Variação: 76.800 a 89.900 milhas/pontos
+

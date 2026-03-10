@@ -1,0 +1,46 @@
+# Análise Detalhada: MileagePlus
+
+
+- **Buenos Aires > Frankfurt** | *Executiva*
+  - Média: **110.000** milhas/pontos
+- **Buenos Aires > Frankfurt** | *Primeira Classe*
+  - Média: **165.000** milhas/pontos
+- **Campinas > Fort Lauderdale** | *Executiva*
+  - Média: **88.000** milhas/pontos
+- **Campinas > Lisboa** | *Executiva*
+  - Média: **90.000** milhas/pontos
+- **Frankfurt > São Paulo** | *Primeira Classe*
+  - Média: **165.000** milhas/pontos
+- **Joanesburgo > Perth** | *Executiva*
+  - Média: **140.000** milhas/pontos
+- **Nova Deli > Melbourne** | *Primeira Classe*
+  - Média: **140.000** milhas/pontos
+- **Nova Deli > São Francisco** | *Primeira Classe*
+  - Média: **220.000** milhas/pontos
+- **Nova York > Mumbai** | *Primeira Classe*
+  - Média: **220.000** milhas/pontos
+- **Paris > Pequim** | *Primeira Classe*
+  - Média: **220.000** milhas/pontos
+- **São Paulo > Buenos Aires** | *Executiva*
+  - Média: **45.000** milhas/pontos
+- **São Paulo > Cidade do Cabo** | *Econômica*
+  - Média: **45.000** milhas/pontos
+- **São Paulo > Cidade do Cabo** | *Executiva*
+  - Média: **90.000** milhas/pontos
+- **São Paulo > Frankfurt** | *Primeira Classe*
+  - Média: **165.000** milhas/pontos
+- **São Paulo > Joanesburgo** | *Econômica*
+  - Média: **45.000** milhas/pontos
+- **São Paulo > Joanesburgo** | *Executiva*
+  - Média: **90.000** milhas/pontos
+- **São Paulo > Roma** | *Executiva*
+  - Média: **110.000** milhas/pontos
+- **São Paulo > Zurique** | *Executiva*
+  - Média: **110.000** milhas/pontos
+- **Tóquio > Honolulu** | *Primeira Classe*
+  - Média: **165.000** milhas/pontos
+- **Tóquio > São Francisco** | *Primeira Classe*
+  - Média: **220.000** milhas/pontos
+- **Viena > Zurique > São Paulo** | *Executiva*
+  - Média: **110.000** milhas/pontos
+

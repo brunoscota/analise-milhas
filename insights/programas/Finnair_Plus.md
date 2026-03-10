@@ -1,0 +1,80 @@
+# Análise Detalhada: Finnair Plus
+
+
+- **Amsterdam > Hong Kong** | *Executiva*
+  - Média: **72.500** milhas/pontos
+- **Bogotá > Miami** | *Executiva*
+  - Média: **55.000** milhas/pontos
+- **Buenos Aires > Miami** | *Executiva*
+  - Média: **55.000** milhas/pontos
+- **Buenos Aires > Nova York** | *Executiva*
+  - Média: **55.000** milhas/pontos
+- **Buenos Aires > Nova York** | *Primeira Classe*
+  - Média: **75.000** milhas/pontos
+- **Chicago > Tóquio** | *Primeira Classe*
+  - Média: **125.000** milhas/pontos
+- **Dallas > Tóquio** | *Primeira Classe*
+  - Média: **125.000** milhas/pontos
+- **Helsinki > Tóquio** | *Primeira Classe*
+  - Média: **125.000** milhas/pontos
+- **Helsinki > Xangai** | *Executiva*
+  - Média: **62.500** milhas/pontos
+- **Lima > Miami** | *Executiva*
+  - Média: **55.000** milhas/pontos
+- **Los Angeles > Nadi** | *Executiva*
+  - Média: **85.000** milhas/pontos
+- **Melbourne > Hong Kong** | *Executiva*
+  - Média: **85.000** milhas/pontos
+- **Nova York > Helsinki** | *Executiva*
+  - Média: **62.500** milhas/pontos
+- **Perth > Hong Kong** | *Executiva*
+  - Média: **85.000** milhas/pontos
+- **Rio de Janeiro > Dallas** | *Executiva*
+  - Média: **55.000** milhas/pontos
+- **Rio de Janeiro > Miami** | *Econômica*
+  - Média: **23.000** milhas/pontos
+- **Rio de Janeiro > Nova York** | *Econômica*
+  - Média: **23.000** milhas/pontos
+- **Santiago > Miami** | *Executiva*
+  - Média: **55.000** milhas/pontos
+- **Santiago > Nova York** | *Executiva*
+  - Média: **74.500** milhas/pontos
+- **Seul > Helsinki** | *Executiva*
+  - Média: **62.500** milhas/pontos
+- **Sydney > Hong Kong** | *Executiva*
+  - Média: **85.000** milhas/pontos
+- **Sydney > Los Angeles** | *Executiva*
+  - Média: **95.000** milhas/pontos
+- **São Paulo > Boston** | *Executiva*
+  - Média: **74.500** milhas/pontos
+- **São Paulo > Casablanca** | *Econômica*
+  - Média: **17.500** milhas/pontos
+- **São Paulo > Casablanca** | *Executiva*
+  - Média: **50.500** milhas/pontos
+- **São Paulo > Lima** | *Executiva*
+  - Média: **20.000** milhas/pontos
+- **São Paulo > Londres > Helsinki > Tromso** | *Executiva + Executiva + Econômica*
+  - Média: **146.000** milhas/pontos
+- **São Paulo > Los Angeles** | *Executiva*
+  - Média: **74.500** milhas/pontos
+- **São Paulo > Miami** | *Econômica*
+  - Média: **23.000** milhas/pontos
+- **São Paulo > Miami** | *Executiva*
+  - Média: **66.424** milhas/pontos
+  - Variação: 55.000 a 74.500 milhas/pontos
+- **São Paulo > Miami** | *Primeira Classe*
+  - Média: **75.000** milhas/pontos
+- **São Paulo > Nova York** | *Econômica*
+  - Média: **23.000** milhas/pontos
+- **São Paulo > Nova York** | *Executiva*
+  - Média: **59.333** milhas/pontos
+  - Variação: 55.000 a 74.500 milhas/pontos
+- **São Paulo > Orlando** | *Econômica*
+  - Média: **28.500** milhas/pontos
+- **São Paulo > Orlando** | *Executiva*
+  - Média: **74.500** milhas/pontos
+- **São Paulo > Santiago** | *Executiva*
+  - Média: **20.000** milhas/pontos
+- **Tromso > Helsinki > Londres > São Paulo** | *Executiva + Executiva + Econômica*
+  - Média: **146.000** milhas/pontos
+
